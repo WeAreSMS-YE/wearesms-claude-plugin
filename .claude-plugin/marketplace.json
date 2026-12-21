@@ -1,0 +1,14 @@
+{
+  "name": "wearesms",
+  "owner": {
+    "name": "WeAreSMS"
+  },
+  "description": "WeAreSMS plugins for Claude Code: UK business SMS and WhatsApp.",
+  "plugins": [
+    {
+      "name": "wearesms",
+      "source": "./wearesms",
+      "description": "WeAreSMS for Claude Code: the WeAreSMS MCP (browser sign-in) plus playbooks for compliant campaigns, replying to leads and a daily summary."
+    }
+  ]
+}

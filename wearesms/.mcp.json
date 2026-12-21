@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "wearesms": {
+      "type": "http",
+      "url": "https://api.wearesms.com/mcp"
+    }
+  }
+}

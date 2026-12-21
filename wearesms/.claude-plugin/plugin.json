@@ -1,0 +1,18 @@
+{
+  "name": "wearesms",
+  "version": "0.1.0",
+  "description": "Work with your WeAreSMS account from Claude Code: credits, contacts, lists, segments, campaigns and inbox replies, with playbooks for a compliant UK SMS campaign, replying to leads and a daily summary. Sign in with WeAreSMS in the browser; nothing is sent without a preview and your yes.",
+  "author": {
+    "name": "WeAreSMS"
+  },
+  "homepage": "https://www.wearesms.com",
+  "keywords": [
+    "sms",
+    "whatsapp",
+    "marketing",
+    "uk",
+    "mcp"
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://www.wearesms.com/privacy-policy/"
+}
